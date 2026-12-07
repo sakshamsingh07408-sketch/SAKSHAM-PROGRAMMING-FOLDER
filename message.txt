@@ -1,0 +1,5 @@
+WELCOME TO C FILE HANDLING!
+This is a simple example of file handling in C.
+We can write multiple lines to a file using fprintf.
+We can also read from a file using fgets.
+This is the end of the message.
